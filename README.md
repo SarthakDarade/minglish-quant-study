@@ -77,7 +77,7 @@ minglish-quant-study/
 ```
 
 ## Reproduction
-
+```bash
 # 1. Build llama-server from llama.cpp
 git clone [https://github.com/ggml-org/llama.cpp.git](https://github.com/ggml-org/llama.cpp.git)
 cmake -B llama.cpp/build -S llama.cpp && cmake --build llama.cpp/build --target llama-server -j$(nproc)
@@ -95,6 +95,7 @@ python3 scripts/analyze.py
 python3 scripts/cmi_and_errors.py
 python3 scripts/stats_tests.py
 python3 scripts/extra_metrics.py
+```
 
 ## Citation
 @misc{darade2026lostincompression,
