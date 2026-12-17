@@ -103,6 +103,6 @@ python3 scripts/extra_metrics.py
   title={Lost in Compression: Asymmetric Degradation of Sub-4-Bit Quantized LLMs on Marathi-English Code-Mixed and Devanagari Prompts},
   author={Sarthak Santosh Darade},
   year={2026},
-  howpublished={\url{[https://github.com/YOUR_GITHUB_USERNAME/minglish-quant-study](https://github.com/YOUR_GITHUB_USERNAME/minglish-quant-study)}}
+  howpublished={\url{[https://github.com/SarthakDarade/minglish-quant-study](https://github.com/SarthakDarade/minglish-quant-study)}}
 }
 ```
