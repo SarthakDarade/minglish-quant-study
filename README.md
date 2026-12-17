@@ -4,7 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Dataset: 300 Parallel Prompts](https://img.shields.io/badge/Dataset-300%20Parallel%20Prompts-green.svg)](data/benchmark.jsonl)
 [![Evaluations: 13,500 Inferences](https://img.shields.io/badge/Evaluations-13%2C500%20CPU%20Inferences-orange.svg)](results/summary.csv)
-[![DOI](https://zenodo.org/badge/github/1485148616.svg)](https://doi.org/10.5281/zenodo.24876599)
+[![DOI](https://shields.io)](https://doi.org/10.5281/zenodo.24876599)
+
 
 Empirical, cross-architecture study evaluating how sub-4-bit post-training weight quantization (GGUF via `llama.cpp`) affects compact instruction-tuned LLMs on **Marathi-English code-mixed ("Minglish")** and **native Devanagari Marathi** prompts compared to semantically identical **English** prompts.
 
